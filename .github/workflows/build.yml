@@ -18,7 +18,7 @@ jobs:
         run: sudo bash ./build.sh
       - name: Compress
         run: |
-          sudo chown -R "$USER" out
+          sudo chown -R "$USER:$(id -gn)" out
           cd out
           xz -T0 -3 BudgieOS-Pi5-1.0.img
           sha256sum BudgieOS-Pi5-1.0.img.xz > SHA256SUMS.txt
