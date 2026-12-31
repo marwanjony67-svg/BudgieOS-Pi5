@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Steam
+Comment=Game launcher (experimental on Pi 5)
+Exec=budgie-app steam
+Icon=steam
+Categories=Game;

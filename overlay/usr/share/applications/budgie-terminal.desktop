@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=BNU Terminal
+Comment=Command line
+Exec=xfce4-terminal --title="BNU Terminal"
+Icon=utilities-terminal
+Categories=System;TerminalEmulator;

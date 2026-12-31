@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Budgie Store
+Comment=Install applications
+Exec=/usr/lib/budgieos/store.py
+Icon=system-software-install
+Categories=System;

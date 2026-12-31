@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=File Boss
+Comment=BudgieOS file manager (based on Thunar)
+Exec=thunar %U
+Icon=system-file-manager
+Categories=System;FileManager;

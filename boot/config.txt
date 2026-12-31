@@ -1,0 +1,13 @@
+# BudgieOS Pi 5 Edition
+arm_64bit=1
+kernel=vmlinuz
+cmdline=cmdline.txt
+initramfs initrd.img followkernel
+disable_splash=1
+dtoverlay=vc4-kms-v3d
+max_framebuffers=2
+disable_overscan=1
+disable_fw_kms_setup=1
+dtparam=audio=on
+camera_auto_detect=1
+display_auto_detect=1

@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=BudgieOS Welcome
+Exec=/usr/lib/budgieos/welcome.sh
+OnlyShowIn=XFCE;

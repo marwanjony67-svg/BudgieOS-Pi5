@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=BudgieOS
+Description=BudgieOS boot logo
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/budgieos
+ScriptFile=/usr/share/plymouth/themes/budgieos/budgieos.script

@@ -1,0 +1,11 @@
+[Unit]
+Description=Expand BudgieOS to fill the SD card
+After=local-fs.target
+ConditionPathExists=!/var/lib/budgieos-grown
+
+[Service]
+Type=oneshot
+ExecStart=/usr/lib/budgieos/growfs.sh
+
+[Install]
+WantedBy=multi-user.target

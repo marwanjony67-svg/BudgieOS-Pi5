@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Task Manager
+Comment=Processes and performance
+Exec=xfce4-taskmanager
+Icon=utilities-system-monitor
+Categories=System;

@@ -1,0 +1,14 @@
+linux-raspi linux-firmware-raspi flash-kernel u-boot-tools initramfs-tools zstd
+systemd-sysv sudo dbus-user-session locales tzdata ca-certificates nano curl
+netplan.io network-manager network-manager-gnome wpasupplicant wireless-regdb iw
+bluez blueman rfkill
+pipewire pipewire-pulse pipewire-alsa wireplumber libspa-0.2-bluetooth pavucontrol alsa-utils
+xserver-xorg xserver-xorg-input-libinput x11-xserver-utils lightdm lightdm-gtk-greeter
+xfce4-session xfce4-panel xfwm4 xfdesktop4 xfce4-settings thunar thunar-volman thunar-archive-plugin xarchiver
+xfce4-terminal xfce4-taskmanager xfce4-whiskermenu-plugin xfce4-pulseaudio-plugin xfce4-notifyd xfce4-power-manager xfce4-screenshooter mousepad ristretto
+policykit-1-gnome gvfs gvfs-backends udisks2 ntfs-3g exfatprogs dosfstools cloud-guest-utils
+libgl1-mesa-dri mesa-vulkan-drivers mesa-utils
+python3 python3-gi gir1.2-gtk-3.0 snapd
+plymouth plymouth-themes
+arc-theme papirus-icon-theme fonts-ubuntu fonts-noto-core
+linux-firmware pi-bluetooth xfce4-appfinder xdg-utils librsvg2-common dbus-x11 upower iputils-ping

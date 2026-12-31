@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Firefox
+Comment=Web browser
+Exec=budgie-app firefox
+Icon=firefox
+Categories=Network;WebBrowser;

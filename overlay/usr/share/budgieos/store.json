@@ -1,0 +1,14 @@
+[
+ ["Firefox", "Web browser", "snap", "firefox"],
+ ["Steam", "Game launcher - experimental on Pi 5", "snap", "steam"],
+ ["VLC", "Video and music player", "apt", "vlc"],
+ ["GIMP", "Image editor", "apt", "gimp"],
+ ["LibreOffice", "Office suite", "apt", "libreoffice"],
+ ["Inkscape", "Vector drawing", "apt", "inkscape"],
+ ["Geany", "Code editor", "apt", "geany"],
+ ["RetroArch", "Retro game emulator front end", "apt", "retroarch"],
+ ["SuperTuxKart", "3D kart racing", "apt", "supertuxkart"],
+ ["Thunderbird", "Email", "snap", "thunderbird"],
+ ["OBS Studio", "Screen recording", "apt", "obs-studio"],
+ ["Git", "Version control", "apt", "git"]
+]

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Settings
+Comment=Settings and Control Panel
+Exec=/usr/lib/budgieos/control.py
+Icon=preferences-system
+Categories=Settings;
